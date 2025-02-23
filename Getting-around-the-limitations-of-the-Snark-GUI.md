@@ -1,5 +1,5 @@
 ## Introduction
-This is a help page made to guide you through some of the rough parts of the GUI for the first alpha release of Snark. I wanted to get this first alpha release as soon as I possibly could within this month, meaning that I had to make some tough decisions on whether I should leave a feature out or work on polishing it further. As a result some things like adding in new entries for games and compilers had been left half-baked. This wiki page will help you get around the limitations of said half-baked features.
+This is a help page made to guide you through some of the rough parts of the GUI for the first alpha release of Snark. I wanted to get this first alpha release as soon as I possibly could within this month, meaning that I had to make some tough decisions on whether I should leave a feature out or work on polishing it further. As a result some things like adding in new entries for compilers had been left half-baked. This wiki page will help you get around the limitations of said half-baked features.
 
 ## Adding Compilers
 
@@ -81,10 +81,6 @@ GoldSRC
 Svengine
 
 ```
-To get Snark to see your new compiler, you need to add the name of your compiler in a new line in this text file (please keep the empty line in the end as Snark may remove the entry for your compiler if you don't) it has to be the name of the compiler, capitals and all.
+To get Snark to see your new compiler, you need to add the name of your compiler in a new line in this text file (please keep the empty line in the end as Snark may remove the entry for your compiler if you don't) it has to be the name of the compiler, capitals and all. Once everything is saved, restart Snark and you'll see your changes.
 
-If you do everything and Snark doesn't open, that means you've formatted the compilers.json file wrong, open up the program with a terminal and it will tell you where it found the wrongly formatted line it had issues with. Otherwise, if Snark opens just fine, you should now see that the compiler you've addded manually has been detected by the program.
-
-## Adding new games
-
-To manually add new games, you'll have to follow the same steps for adding in new compilers, except the two files you need to edit will be 'profiles.json' and 'games.txt'.
+If you do everything and Snark doesn't open, that means you've formatted the compilers.json file wrong, open up the program with a terminal and it will tell you where it found the wrongly formatted line it had issues with and fix it.
