@@ -35,6 +35,7 @@ To add a new compiler in, go to the folder you have Snark installed in and go to
             "capabilities": {
                 "fullbright": false,
                 "flatshade": false,
+                "chromeTRM": false,
                 "1024px": false,
                 "unlockedChrome": false,
                 "cliptotextures": true
@@ -60,6 +61,7 @@ To add a new compiler in, go to the folder you have Snark installed in and go to
             "capabilities": {
                 "fullbright": true,
                 "flatshade": true,
+                "chromeTRM": true,
                 "1024px": true,
                 "unlockedChrome": true,
                 "cliptotextures": false
