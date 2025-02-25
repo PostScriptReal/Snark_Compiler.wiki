@@ -1,0 +1,25 @@
+## Introduction
+This wiki page is a guide on how to use Snark, despite the many similarities Snark's GUI has to Crowbar's GUI, there are some differences that it has that might be confusing to users coming from Crowbar. This guide covers everything, from decompiling, to compiling and more!
+
+## Decompiling
+
+![Screenshot of decompiler menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/decompWin.png)
+
+To decompile models using Snark, you need to specify an MDL file to decompile (if you don't specify an output folder, the decompiler's output will be placed in a subfolder of where the MDL file is located) and that's it! Once you click on the 'Decompile' button, your model will be decompiled without issue and placed wherever you specified the output folder to be. You can also enable 'Write log to file' as an option if you want the decompiler's output saved if an error occurs, logs are placed inside the logs folder inside the directory Snark is located in.
+
+## Compiling
+
+![Screenshot of compiler menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/compWin.png)
+
+To compile models using Snark, you need to specify a QC file to give to the compiler of your choice (if you don't specify an output folder, the compiler's output will be placed in a subfolder of where the QC file is located). Additionally, you need to select the compiler and game you're compiling for so you can get accurate reporting of any incompatibilities between what your compiler and your game supports, Snark currently comes with a profile for Half-Life and Sven Co-op and the compilers for both (more will be added in future updates).
+
+If you have the Half-Life SDK and/or the Sven Co-op SDK installed in the same location as Steam, then you don't need to configure anything else before hitting the compile button (aside from the advanced options which I will touch on in a moment). Otherwise if you have either SDK installed in a separate location to the main Steam installation, then you need to go to the compilers tab and enter the location of the compiler executable in the 'Custom path' field (make sure you have selected the correct compiler in the drop down menu above). Once you have entered that in, you can save it by clicking the save path button (or by clicking into the text field of the drop down menu so the entry loses focus).
+
+![Screenshot of compiler setup menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/compSetup.png)
+
+In the compiler GUI, there are many different checkboxes for each command-line argument for the compiler you have selected. If you want to know what they do, hover your mouse over each one and you'll get a tool tip explaining what they do. For example, the -i option tells the compiler to ignore all warnings while compiling the model.
+
+Once you have finished configuring stuff, you can click the compiler button and Snark will interface with the compiler you have chosen, give you the output and move everything to the output folder you have specified.
+**IF YOU ARE A LINUX USER AND YOU GET 'wine: command not found' IN THE CONSOLE, THAT MEANS YOU HAVE NOT INSTALLED WINE (OR YOU INSTALLED THE FLATPAK, WHICH ISN'T SUPPORTED).**
+
+**To get Snark to use the compiler you must install the system version of Wine by either using your package manager (through sudo apt install wine for Ubuntu/Debian systems or the equivalent for your distro) or by going to the software store, searching for 'wine', making sure you're installing the system version and not the Flatpak and clicking the install button.**
