@@ -75,7 +75,7 @@ To add a new compiler, add a comma next to the curly bracket on the third-last l
 
 Once that's done, change the name of the new compiler to whatever you want, also make sure you change the default paths to where the compiler should be located, if it has multiple directories it can be found in, make it a list just like the path variables above, if not then you can just make it a singular string pointing to the compiler's location.
 
-If you have copied the "Svengine" entry, you should change the "type" value to something else as the program uses the type value to change the listed parameters in advanced options if the type is "Svengine". If your compiler doesn't support 1024px textures or non 64x64 chrome textures, then change both the "1024px" and "unlockedChrome" values to "false" (you don't need to do anything with the other values as Snark doesn't use them as of now)
+If you have copied the "Svengine" entry, you should change the "type" value to something else as the program uses the type value to change the listed parameters in advanced options if the type is "Svengine". If your compiler doesn't support 1024px textures or non 64x64 chrome textures, then change both the "1024px" and "unlockedChrome" values to "false", same with the other options if the compiler doesn't support those additional $texrendermodes.
 
 Once you're done, save your changes to compilers.json and open up 'compilers.txt' in any text editor, when the file is open you'll see this:
 ```
