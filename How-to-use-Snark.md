@@ -23,3 +23,11 @@ Once you have finished configuring stuff, you can click the compiler button and 
 **IF YOU ARE A LINUX USER AND YOU GET 'wine: command not found' IN THE CONSOLE, THAT MEANS YOU HAVE NOT INSTALLED WINE (OR YOU INSTALLED THE FLATPAK, WHICH ISN'T SUPPORTED).**
 
 **To get Snark to use the compiler you must install the system version of Wine by either using your package manager (through sudo apt install wine for Ubuntu/Debian systems or the equivalent for your distro) or by going to the software store, searching for 'wine', making sure you're installing the system version and not the Flatpak and clicking the install button.**
+
+## Setting up HLAM/HLMV for Snark
+
+In alpha version 0.1.1, the ability to open models in your preferred model viewer was introduced. As with everything in Snark, this feature requires little configuration, if at all.
+
+To set up HLMV within Snark, you need to go to the options tab and click on the _Model Viewers_ sub-category. If you use Half-Life Asset Manager (the portable version will not work), you can select the Half-Life Asset Manager option in the drop down menu. If you are using a different model viewer (or you have installed the portable version of HLAM), you need to select the _Other_ option and click the _Set Model Viewer Executable_ button. Then in the file explorer menu that opens up, find the executable for your model viewer, select it and click _Open_.
+
+Now that you've done what was outlined above, you'll see that a button named "Open model in HLMV" will show up whenever you select a model in the Decompile menu, or when you select a .qc file (if the model is located in the models subfolder in the same directory) or compile a model in the compiler menu. Clicking the button will open up HLMV with your model loaded in automatically.
