@@ -7,6 +7,8 @@ This wiki page is a guide on how to use Snark, despite the many similarities Sna
 
 To decompile models using Snark, you need to specify an MDL file to decompile (if you don't specify an output folder, the decompiler's output will be placed in a subfolder of where the MDL file is located) and that's it! If you are decompiling a model that's compiled using a modern StudioMDL like Sven Co-op's or DoomMusic's StudioMDL (or you are working with Xash3D), then select the appropriate option in the _Quick Setup Presets_ dropdown. Once you click on the 'Decompile' button, your model will be decompiled without issue and placed wherever you specified the output folder to be. You can also enable 'Write log to file' as an option if you want the decompiler's output saved if an error occurs, logs are placed inside the logs folder inside the directory Snark is located in.
 
+**NOTE FOR 'FIX UV SHIFTS' OPTION**: The decompiler will shift the UVs of the model by default so older model compilers (such as the HLSDK StudioMDL) that have issues with shifting model UVs will not end up shifting the model's UVs further. If you are using modern StudioMDL executables, such as the Sven Co-op or DoomMusic StudioMDL that have fixed the shifting issues from the HLSDK StudioMDL, you should enable this option to get accurate results for them.
+
 ## Compiling
 
 ![Screenshot of compiler menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/compWin.png)
