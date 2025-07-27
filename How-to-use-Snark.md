@@ -33,3 +33,17 @@ In alpha version 0.1.1, the ability to open models in your preferred model viewe
 To set up HLMV within Snark, you need to go to the options tab and click on the _Model Viewers_ sub-category. If you use Half-Life Asset Manager (the portable version will not work), you can select the Half-Life Asset Manager option in the drop down menu. If you are using a different model viewer (or you have installed the portable version of HLAM), you need to select the _Other_ option and click the _Set Model Viewer Executable_ button. Then in the file explorer menu that opens up, find the executable for your model viewer, select it and click _Open_.
 
 Now that you've done what was outlined above, you'll see that a button named "Open model in HLMV" will show up whenever you select a model in the Decompile menu, or when you select a .qc file (if the model is located in the models subfolder in the same directory) or compile a model in the compiler menu. Clicking the button will open up HLMV with your model loaded in automatically.
+
+## Batch Decompiling and Compiling
+
+In alpha version 0.3.0, Snark's compiling and decompiling functions were completely overhauled to allow support for decompiling and compiling multiple models at once! The key difference between Snark and Crowbar's functionality for this, is that Snark gives you more control over what you want to decompile/compile and where to place them. Sounds daunting? Don't worry! It's not much different compared to how you'd do things in Crowbar.
+
+To start a batch decompile/compile job, go to the dropdown menu next to the top-most 'Browse' button and select 'Folder', then click 'Browse' and it will let you select a folder of models/model sources. Once you have located it, click okay, and you're ready. (It is recommended that you specify the output folder as that might lead to unexpected behaviour, despite me trying to account for it)
+
+However, let's say there's some models you want to skip in the batch process, or maybe you want one model to be in a different folder to what's specified in the compile/decompile menu. Then you need to go to the 'Batch Manager' tab, it should already open to the correct tab if you've followed the previous instructions, the menu should look like this (with items in the box):
+
+![Screenshot of Batch Manager menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/batchManager.png)
+
+Here, you can select one or multiple different items in the list. To skip a model(s), select it and check the 'Skip model' Checkbox. When you go back to the Decompile/Compile menu and hit the Decompile/Compile button, you'll see that the model(s) that you've marked did not get processed.
+
+If you want one model to be placed in a different folder than the rest, then select it and uncheck 'Use Output Path' at the bottom. Then specify a path, it needs to be an absolute path (like 'home/USER/Documents/model' or 'C:\\Users\\USER\\Documents\\model'). Once you have specified a path in the entry, click 'Save Path' and you're good!
