@@ -38,7 +38,7 @@ Now that you've done what was outlined above, you'll see that a button named "Op
 
 In alpha version 0.3.0, Snark's compiling and decompiling functions were completely overhauled to allow support for decompiling and compiling multiple models at once! The key difference between Snark and Crowbar's functionality for this, is that Snark gives you more control over what you want to decompile/compile and where to place them. Sounds daunting? Don't worry! It's not much different compared to how you'd do things in Crowbar.
 
-To start a batch decompile/compile job, go to the dropdown menu next to the top-most 'Browse' button and select 'Folder', then click 'Browse' and it will let you select a folder of models/model sources. Once you have located it, click okay, and you're ready. (It is recommended that you specify the output folder as that might lead to unexpected behaviour, despite me trying to account for it)
+To start a batch decompile/compile job, go to the dropdown menu next to the top-most 'Browse' button and select 'Folder', then click 'Browse' and it will let you select a folder of models/model sources. Once you have located it, click okay, and you're ready.
 
 However, let's say there's some models you want to skip in the batch process, or maybe you want one model to be in a different folder to what's specified in the compile/decompile menu. Then you need to go to the 'Batch Manager' tab, it should already open to the correct tab if you've followed the previous instructions, the menu should look like this (with items in the box):
 
