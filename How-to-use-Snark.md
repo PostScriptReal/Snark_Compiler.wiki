@@ -13,9 +13,9 @@ If you don't want to change the Quick Setup Presets every time you open the prog
 
 ![Screenshot of compiler menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/compWin.png)
 
-To compile models using Snark, you need to specify a QC file to give to the compiler of your choice (if you don't specify an output folder, the compiler's output will be placed in a subfolder of where the QC file is located). Additionally, you need to select the compiler and game you're compiling for so you can get accurate reporting of any incompatibilities between what your compiler and your game supports, Snark currently comes with a profile for Half-Life and Sven Co-op and the compilers for both (more will be added in future updates).
+To compile models using Snark, you need to specify a QC file to give to the compiler of your choice (if you don't specify an output folder and you're not batch compiling, the compiler's output will be placed in a subfolder of where the QC file is located). Additionally, you need to select the compiler and game you're compiling for so you can get accurate reporting of any incompatibilities between what your compiler and your game supports, Snark currently comes with a profile for Half-Life and Sven Co-op and 4 compilers (more will be added in future updates).
 
-If you have the Half-Life SDK and/or the Sven Co-op SDK installed in the same location as Steam, then you don't need to configure anything else before hitting the compile button (aside from the advanced options which I will touch on in a moment). Otherwise if you have either SDK installed in a separate location to the main Steam installation, then you need to go to the compilers tab and enter the location of the compiler executable in the 'Custom path' field (make sure you have selected the correct compiler in the drop down menu above). Once you have entered that in, you can save it by clicking the save path button (or by clicking into the text field of the drop down menu so the entry loses focus).
+If you want to use a different compiler outside of what Snark offers, you need to go to the compilers tab and enter the location of the compiler executable in the 'Custom path' field in any of the slots (make sure you have selected the correct compiler in the drop down menu above). You cannot have custom compiler entries or slots at this point in time. Once you have entered that in, you can save it by clicking the save path button (or by clicking into the text field of the drop down menu so the entry loses focus).
 
 ![Screenshot of compiler setup menu](https://github.com/PostScriptReal/Snark_Compiler/blob/main/git_images/compSetup.png)
 
@@ -23,8 +23,6 @@ In the compiler GUI, there are many different checkboxes for each command-line a
 
 Once you have finished configuring stuff, you can click the compiler button and Snark will interface with the compiler you have chosen, give you the output and move everything to the output folder you have specified.
 **IF YOU ARE A LINUX USER AND YOU GET 'wine: command not found' IN THE CONSOLE, THAT MEANS YOU HAVE NOT INSTALLED WINE (OR YOU INSTALLED THE FLATPAK, WHICH ISN'T SUPPORTED).**
-
-**To get Snark to use the compiler you must install the system version of Wine by either using your package manager (through sudo apt install wine for Ubuntu/Debian systems or the equivalent for your distro) or by going to the software store, searching for 'wine', making sure you're installing the system version and not the Flatpak and clicking the install button.**
 
 ## Setting up HLAM/HLMV for Snark
 
@@ -46,4 +44,4 @@ However, let's say there's some models you want to skip in the batch process, or
 
 Here, you can select one or multiple different items in the list. To skip a model(s), select it and check the 'Skip model' checkbox. When you go back to the Decompile/Compile menu and hit the Decompile/Compile button, you'll see that the model(s) that you've marked did not get processed.
 
-If you want one model to be placed in a different folder than the rest, then select it and uncheck 'Use Output Path' at the bottom. Then specify a path, it needs to be an absolute path (like 'home/USER/Documents/model' or 'C:\\Users\\USER\\Documents\\model'). Once you have specified a path in the entry, click 'Save Path' and you're good!
+If you want a model to be placed in a different folder than the rest, then select it and uncheck 'Use Output Path' at the bottom. Then specify a path, it needs to be an absolute path (like 'home/USER/Documents/model' or 'C:\\Users\\USER\\Documents\\model'). Once you have specified a path in the entry, click 'Save Path' and you're good!
